@@ -1,0 +1,247 @@
+﻿<Window x:Class="WpfApp1.AboutUs"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="About Us - Smart Retail Inventory" Height="700" Width="900"
+        WindowStartupLocation="CenterScreen" Background="#ECF0F1">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <!-- Header -->
+        <Border Background="#16A085" Grid.Row="0" Padding="20">
+            <StackPanel>
+                <TextBlock Text="About Smart Retail Inventory" FontSize="36" FontWeight="Bold" 
+                          Foreground="White" HorizontalAlignment="Center"/>
+                <TextBlock Text="Your trusted partner in retail management" FontSize="16" 
+                          Foreground="#E8F8F5" HorizontalAlignment="Center" Margin="0,8,0,0"/>
+            </StackPanel>
+        </Border>
+
+        <!-- Main Content -->
+        <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto">
+            <StackPanel Margin="40,30">
+                <!-- Company Overview -->
+                <Border Background="White" BorderBrush="#BDC3C7" BorderThickness="2" 
+                        CornerRadius="10" Padding="30" Margin="0,0,0,20">
+                    <StackPanel>
+                        <TextBlock Text="🏢 Our Company" FontSize="26" FontWeight="Bold" 
+                                  Foreground="#2C3E50" Margin="0,0,0,20"/>
+
+                        <TextBlock TextWrapping="Wrap" FontSize="15" Foreground="#34495E" LineHeight="26">
+                            <Run Text="Smart Retail Inventory was founded in 2018 with a vision to revolutionize how retail businesses manage their inventory. "/>
+                            <Run Text="We understand the challenges that retailers face in today's fast-paced market, from stock management to customer satisfaction. "/>
+                            <Run Text="Our innovative solutions combine cutting-edge technology with user-friendly interfaces to deliver exceptional results."/>
+                            <LineBreak/><LineBreak/>
+                            <Run Text="With over 5 years of experience and serving more than 10,000 businesses worldwide, we've become a trusted name in retail technology. "/>
+                            <Run Text="Our platform has processed over 50 million transactions and helped businesses reduce inventory costs by an average of 35%."/>
+                        </TextBlock>
+                    </StackPanel>
+                </Border>
+
+                <!-- Mission & Vision -->
+                <Grid Margin="0,0,0,20">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="20"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+
+                    <Border Grid.Column="0" Background="White" BorderBrush="#3498DB" 
+                            BorderThickness="2" CornerRadius="10" Padding="25">
+                        <StackPanel>
+                            <TextBlock Text="🎯 Our Mission" FontSize="22" FontWeight="Bold" 
+                                      Foreground="#3498DB" Margin="0,0,0,15"/>
+                            <TextBlock TextWrapping="Wrap" FontSize="14" Foreground="#34495E" LineHeight="24">
+                                <Run Text="To empower retailers with intelligent inventory management tools that simplify operations, "/>
+                                <Run Text="reduce costs, and enhance customer satisfaction through innovative technology and exceptional support."/>
+                            </TextBlock>
+                        </StackPanel>
+                    </Border>
+
+                    <Border Grid.Column="2" Background="White" BorderBrush="#E74C3C" 
+                            BorderThickness="2" CornerRadius="10" Padding="25">
+                        <StackPanel>
+                            <TextBlock Text="🔭 Our Vision" FontSize="22" FontWeight="Bold" 
+                                      Foreground="#E74C3C" Margin="0,0,0,15"/>
+                            <TextBlock TextWrapping="Wrap" FontSize="14" Foreground="#34495E" LineHeight="24">
+                                <Run Text="To become the world's leading retail inventory management platform, "/>
+                                <Run Text="setting the standard for innovation, reliability, and customer success in the retail technology industry."/>
+                            </TextBlock>
+                        </StackPanel>
+                    </Border>
+                </Grid>
+
+                <!-- Key Features -->
+                <Border Background="White" BorderBrush="#BDC3C7" BorderThickness="2" 
+                        CornerRadius="10" Padding="30" Margin="0,0,0,20">
+                    <StackPanel>
+                        <TextBlock Text="⭐ Why Choose Us?" FontSize="26" FontWeight="Bold" 
+                                  Foreground="#2C3E50" Margin="0,0,0,20"/>
+
+                        <Grid>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*"/>
+                                <ColumnDefinition Width="*"/>
+                            </Grid.ColumnDefinitions>
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="Auto"/>
+                                <RowDefinition Height="Auto"/>
+                                <RowDefinition Height="Auto"/>
+                            </Grid.RowDefinitions>
+
+                            <!-- Feature 1 -->
+                            <StackPanel Grid.Row="0" Grid.Column="0" Margin="0,0,15,20">
+                                <TextBlock Text="🚀 Advanced Technology" FontSize="16" FontWeight="SemiBold" 
+                                          Foreground="#3498DB" Margin="0,0,0,8"/>
+                                <TextBlock TextWrapping="Wrap" FontSize="13" Foreground="#7F8C8D" LineHeight="20">
+                                    <Run Text="Powered by AI and machine learning for smart predictions and automated processes."/>
+                                </TextBlock>
+                            </StackPanel>
+
+                            <!-- Feature 2 -->
+                            <StackPanel Grid.Row="0" Grid.Column="1" Margin="15,0,0,20">
+                                <TextBlock Text="📊 Real-Time Analytics" FontSize="16" FontWeight="SemiBold" 
+                                          Foreground="#9B59B6" Margin="0,0,0,8"/>
+                                <TextBlock TextWrapping="Wrap" FontSize="13" Foreground="#7F8C8D" LineHeight="20">
+                                    <Run Text="Track your inventory in real-time with comprehensive dashboards and reports."/>
+                                </TextBlock>
+                            </StackPanel>
+
+                            <!-- Feature 3 -->
+                            <StackPanel Grid.Row="1" Grid.Column="0" Margin="0,0,15,20">
+                                <TextBlock Text="🔒 Bank-Level Security" FontSize="16" FontWeight="SemiBold" 
+                                          Foreground="#E74C3C" Margin="0,0,0,8"/>
+                                <TextBlock TextWrapping="Wrap" FontSize="13" Foreground="#7F8C8D" LineHeight="20">
+                                    <Run Text="Your data is protected with enterprise-grade encryption and security protocols."/>
+                                </TextBlock>
+                            </StackPanel>
+
+                            <!-- Feature 4 -->
+                            <StackPanel Grid.Row="1" Grid.Column="1" Margin="15,0,0,20">
+                                <TextBlock Text="💬 24/7 Support" FontSize="16" FontWeight="SemiBold" 
+                                          Foreground="#27AE60" Margin="0,0,0,8"/>
+                                <TextBlock TextWrapping="Wrap" FontSize="13" Foreground="#7F8C8D" LineHeight="20">
+                                    <Run Text="Our dedicated support team is always available to help you succeed."/>
+                                </TextBlock>
+                            </StackPanel>
+
+                            <!-- Feature 5 -->
+                            <StackPanel Grid.Row="2" Grid.Column="0" Margin="0,0,15,0">
+                                <TextBlock Text="🌍 Global Reach" FontSize="16" FontWeight="SemiBold" 
+                                          Foreground="#F39C12" Margin="0,0,0,8"/>
+                                <TextBlock TextWrapping="Wrap" FontSize="13" Foreground="#7F8C8D" LineHeight="20">
+                                    <Run Text="Serving businesses in over 50 countries with multi-language support."/>
+                                </TextBlock>
+                            </StackPanel>
+
+                            <!-- Feature 6 -->
+                            <StackPanel Grid.Row="2" Grid.Column="1" Margin="15,0,0,0">
+                                <TextBlock Text="📱 Mobile Ready" FontSize="16" FontWeight="SemiBold" 
+                                          Foreground="#16A085" Margin="0,0,0,8"/>
+                                <TextBlock TextWrapping="Wrap" FontSize="13" Foreground="#7F8C8D" LineHeight="20">
+                                    <Run Text="Manage your inventory on-the-go with our responsive mobile interface."/>
+                                </TextBlock>
+                            </StackPanel>
+                        </Grid>
+                    </StackPanel>
+                </Border>
+
+                <!-- Statistics -->
+                <Border Background="#2C3E50" CornerRadius="10" Padding="30" Margin="0,0,0,20">
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="*"/>
+                        </Grid.ColumnDefinitions>
+
+                        <StackPanel Grid.Column="0" HorizontalAlignment="Center">
+                            <TextBlock Text="10,000+" FontSize="32" FontWeight="Bold" 
+                                      Foreground="#3498DB" HorizontalAlignment="Center"/>
+                            <TextBlock Text="Active Users" FontSize="14" Foreground="White" 
+                                      HorizontalAlignment="Center" Margin="0,5,0,0"/>
+                        </StackPanel>
+
+                        <StackPanel Grid.Column="1" HorizontalAlignment="Center">
+                            <TextBlock Text="50M+" FontSize="32" FontWeight="Bold" 
+                                      Foreground="#27AE60" HorizontalAlignment="Center"/>
+                            <TextBlock Text="Transactions" FontSize="14" Foreground="White" 
+                                      HorizontalAlignment="Center" Margin="0,5,0,0"/>
+                        </StackPanel>
+
+                        <StackPanel Grid.Column="2" HorizontalAlignment="Center">
+                            <TextBlock Text="99.9%" FontSize="32" FontWeight="Bold" 
+                                      Foreground="#E74C3C" HorizontalAlignment="Center"/>
+                            <TextBlock Text="Uptime" FontSize="14" Foreground="White" 
+                                      HorizontalAlignment="Center" Margin="0,5,0,0"/>
+                        </StackPanel>
+
+                        <StackPanel Grid.Column="3" HorizontalAlignment="Center">
+                            <TextBlock Text="50+" FontSize="32" FontWeight="Bold" 
+                                      Foreground="#F39C12" HorizontalAlignment="Center"/>
+                            <TextBlock Text="Countries" FontSize="14" Foreground="White" 
+                                      HorizontalAlignment="Center" Margin="0,5,0,0"/>
+                        </StackPanel>
+                    </Grid>
+                </Border>
+
+                <!-- Contact Information -->
+                <Border Background="White" BorderBrush="#BDC3C7" BorderThickness="2" 
+                        CornerRadius="10" Padding="30">
+                    <StackPanel>
+                        <TextBlock Text="📞 Contact Us" FontSize="26" FontWeight="Bold" 
+                                  Foreground="#2C3E50" Margin="0,0,0,20"/>
+
+                        <StackPanel Orientation="Horizontal" Margin="0,0,0,12">
+                            <TextBlock Text="📧 Email:" FontSize="15" FontWeight="SemiBold" 
+                                      Foreground="#3498DB" Width="120"/>
+                            <TextBlock Text="contact@smartretail.com" FontSize="15" Foreground="#34495E"/>
+                        </StackPanel>
+
+                        <StackPanel Orientation="Horizontal" Margin="0,0,0,12">
+                            <TextBlock Text="📱 Phone:" FontSize="15" FontWeight="SemiBold" 
+                                      Foreground="#3498DB" Width="120"/>
+                            <TextBlock Text="+972-50-123-4567" FontSize="15" Foreground="#34495E"/>
+                        </StackPanel>
+
+                        <StackPanel Orientation="Horizontal" Margin="0,0,0,12">
+                            <TextBlock Text="🌐 Website:" FontSize="15" FontWeight="SemiBold" 
+                                      Foreground="#3498DB" Width="120"/>
+                            <TextBlock Text="www.smartretail.com" FontSize="15" Foreground="#34495E"/>
+                        </StackPanel>
+
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="📍 Address:" FontSize="15" FontWeight="SemiBold" 
+                                      Foreground="#3498DB" Width="120"/>
+                            <TextBlock Text="123 Tech Valley, Innovation District, Tel Aviv, Israel" 
+                                      FontSize="15" Foreground="#34495E" TextWrapping="Wrap"/>
+                        </StackPanel>
+                    </StackPanel>
+                </Border>
+            </StackPanel>
+        </ScrollViewer>
+
+        <!-- Footer with Back Button -->
+        <Border Grid.Row="2" Background="#34495E" Padding="20">
+            <Grid>
+                <TextBlock Text="© 2025 Smart Retail Inventory. All Rights Reserved." 
+                          FontSize="13" Foreground="White" VerticalAlignment="Center" 
+                          HorizontalAlignment="Center"/>
+                <Button Content="← Back to Home" Width="150" Height="40"
+                        Background="#3498DB" Foreground="White" FontSize="14" FontWeight="Bold"
+                        BorderThickness="0" Cursor="Hand" HorizontalAlignment="Right"
+                        Click="BtnBack_Click">
+                    <Button.Resources>
+                        <Style TargetType="Border">
+                            <Setter Property="CornerRadius" Value="5"/>
+                        </Style>
+                    </Button.Resources>
+                </Button>
+            </Grid>
+        </Border>
+    </Grid>
+</Window>
